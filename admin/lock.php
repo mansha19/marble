@@ -1,0 +1,13 @@
+<?php
+session_start();
+require("dbconnect.php");
+$user=$_SESSION['user'];
+if($user=='')
+{
+?>
+	<script>
+		location.href="index.php";
+	</script>
+<?php
+}
+?>
