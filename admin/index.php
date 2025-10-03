@@ -35,7 +35,7 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 			<ul id="gn-menu" class="gn-menu-main">
 
 				<!-- //nav_agile_w3l -->
-                <li class="second logo admin"><h1><a href="main-page.php"><i class="fa fa-graduation-cap" aria-hidden="true"></i>Aamrkunjj Admin Panel</a></h1></li>
+                <li class="second logo admin"><h1><a href="main-page.php"><i class="fa fa-graduation-cap" aria-hidden="true"></i>Marble Admin Panel</a></h1></li>
 					
 				
 				<li class="second full-screen">

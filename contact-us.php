@@ -19,8 +19,8 @@ if(isset($_POST['submit']))
 	  
 	 $current_date = date('Y-m-d');
 	
-	 $query = "insert into enquiry(fname,lname,mobile,city,state,image,enqry,dateee)
-	 values ('$fname','$lname','$mobile','$city','$state','$filename','$querry','$current_date')";
+	 $query = "insert into enquiry(fname,lname,mobile,city,state,enqry,dateee)
+	 values ('$fname','$lname','$mobile','$city','$state','$querry','$current_date')";
 	 mysql_query($query);
 	 
 	
@@ -136,8 +136,7 @@ alert("Enquiry has been submitted successfully!");
 <div class="form-group col-md-6 col-sm-6 col-xs-12">
 <input type="text" name="state" id="state"  placeholder="State *" required>
 </div>
-	<!-- <div class="form-group col-md-6 col-sm-6 col-xs-12">
-		<input type="file" name="file" id="file" class="form-control"> -->
+	
 <div class="form-group col-md-6 col-sm-6 col-xs-12">
 <textarea id="message" rows="4" name="query"  placeholder="Query *" required></textarea>
 </div>

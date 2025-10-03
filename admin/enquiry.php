@@ -70,10 +70,10 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 										<th>Mobile</th>
 										<th>City</th>
                                     	<th>State</th>
-												  <th>Query</th>
+										<th>Query</th>
 											  
 										
-									 <th>Delete</th>
+									 
 											  </tr>
 											</thead>
                                             
@@ -101,12 +101,7 @@ $id++;
 											<td><?php echo $row["city"];?></td>
 											<td><?php echo $row["state"];?></td>
 												  <td><?php echo $row["enqry"];?></td>
-										    <!-- <td>
-																								
-													 <img src="image/<?php echo $row["image"];?>" width="100px" height="100px">
-												<td> -->
-												<td>	<button data='".$row["id"]."' class='btn btn-danger btn-sm delete-btn'>Delete</button></td>
-												  <!-- </td> -->
+										   
                                         	
 										    	
 
@@ -216,25 +211,6 @@ $id++;
 
 <script type="text/javascript" src="js/bootstrap-3.1.1.min.js"></script>
 
-<?php
-if(isset($_GET['id'])) {
-    $id = $_GET['id'];
 
-    // ... your database connection setup ...
-
-    $sql = "DELETE FROM enquiry WHERE id = ?";
-    $stmt = $con->prepare($sql);
-    $stmt->bind_param("i", $id);
-    
-    if ($stmt->execute()) {
-        echo "Deleted"; // Indicate successful deletion
-    } else {
-        echo "Error deleting record: " . $con->error;
-    }
-    
-    $stmt->close();
-    $con->close();
-}
-?>
 </body>
 </html>

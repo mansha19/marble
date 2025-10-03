@@ -80,7 +80,7 @@ while($row=mysql_fetch_array($res))
 {
 	$cid=$row["cid"];
 	$cat=$row["cat"];
-	
+}
 $i++;
 ?>
 											  <tr>
